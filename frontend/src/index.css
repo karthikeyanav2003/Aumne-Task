@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --accent: #3b82f6;
+    --accent-hover: #2563eb;
+    --text: #e2e8f0;
+    --text-muted: #94a3b8;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-gradient-to-br from-slate-800/70 to-slate-900/70 backdrop-blur-xl border border-slate-700/50 rounded-2xl shadow-2xl transition-all duration-300 hover:shadow-cyan-500/30 hover:scale-[1.02];
+  }
+  .input {
+  @apply w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 transition mb-3;
+}
+.btn-primary {
+  @apply bg-gradient-to-r from-emerald-500 to-cyan-600 text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2;
+}
+  .nav-link {
+    @apply text-xs font-bold tracking-widest uppercase text-slate-400 hover:text-blue-400 transition-colors duration-200;
+  }
+}
